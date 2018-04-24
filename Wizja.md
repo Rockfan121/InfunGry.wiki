@@ -18,11 +18,12 @@ Celem niniejszego dokumentu jest ogólne nakreślenie i scharakteryzowanie wymag
 
 ### 2. Opis problemu
 
+### 3. Opis użytkownika i zewnętrznych podsystemów
+
+### 4. Opis produktu 
 Tworzone produkty mają być częścią systemu infun. W systemie tym będzie można tworzyć zawody, w których będą brali udział gracze. Graczom zostaną przydzielone zadania do rozwiązania, m.in.: tetris, 2048, układanka, wieże Hanoi. 
 Produkty udostępnią je poprzez wykorzystanie istniejących implementacji tych gier. Zapewnią również mechanizmy umożliwiające korzystanie z gier przez system infun.
-
-### 3. Opis użytkownika i zewnętrznych podsystemów
-### 4. Opis produktu
+ 
 ### 5. Wymagania funkcjonalne i ich priorytety
 ### 6. Inne wymagania dotyczące produktu
 ### 7. Wstępna analiza ryzyka
