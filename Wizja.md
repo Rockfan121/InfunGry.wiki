@@ -9,7 +9,7 @@ Celem niniejszego dokumentu jest ogólne nakreślenie i scharakteryzowanie wymag
 
 **1.1 Słownik**
 
-| Pojęcie | Definicja                                                                |
+| Pojęcie | Definicja                                                                    |
 | --------|------------------------------------------------------------------------------|
 |gracz    |osoba rozwiązująca zadania w systemie                                         |
 |system   |infun, system webowy do rozwiązywania zadań w czasie rzeczywistym             |
@@ -33,12 +33,22 @@ Użytkownikiem jest gracz, który grając zdobywa punkty. System będzie wchodzi
 ### 4. Opis produktu 
 
 Produkt obejmuje cztery gry, które będą mogły zostać wykorzystane przez system: 2048, tetris, układanka, wieże Hanoi.
-Każda z tych gier będzie bazowała na istniejącej implementacji w języku JavaScript, która zostanie dostosowana do komunikacji z serwerem. Gry będzie można rozgrywać na różnych poziomach trudności - będą one zależały od parametrów specyficznych dla każdej z gier:
-* układanka - liczba elementów, 
-* wieże Hanoi  - liczbę krążków.
+Każda z tych gier będzie bazowała na istniejącej implementacji w języku JavaScript, która zostanie dostosowana do komunikacji z serwerem. Gry będzie można rozgrywać na różnych poziomach trudności - będą one zależały od parametrów specyficznych dla każdej z gier. 
 
-Wynikiem dla każdego z zadań będzie liczba z zakresu [0-1], którą otrzymuje serwer jako informację zwrotną. 
+Wynikiem dla każdego z zadań będzie liczba z zakresu [0-1] (0 - porażka, 1 - wygrana /najlepszy możliwy wynik), którą otrzymuje serwer jako informację zwrotną. 
 Ponadto wszystkie gry powinny mieć spójną szatę graficzną i prosty interfejs graficzny.
+
+**4.3 Układanka - opis**
+
+Użytkownikowi zostaną wyświetlone kawałki układanki, które po ułożeniu utworzą jakąś grafikę. Kawałki można ze sobą łączyć przeciągając je między sobą. Gracz wygrywa, gdy ułoży całą układankę. 
+
+Poziom trudności będzie uzyskiwany przez skonfigurowanie liczby elementów do ułożenia i ew. wybranie odpowiedniego obrazka (np. grafika z dużą ilością jednego koloru byłaby dla wyższych poziomów trudności). Grafika źródłowa może być wybrana z jakiejś gotowej puli grafik umieszczonej na serwerze. 
+
+**4.4 Wieże Hanoi - opis**
+
+Użytkownikowi zostają wyświetlone trzy słupki, na lewym jest umieszczona określona liczba krążków, pozostałe są puste. Gracz może przeciągać krążki między słupkami, jednak tylko w taki sposób, aby mniejsze krążki były umieszczane na większych. Wygrywa, kiedy wszystkie krążki zostaną przeniesione na prawy słupek. 
+
+Poziom trudności będzie uzyskiwany poprzez wybranie odpowiedniej liczby krążków. 
  
 ### 5. Wymagania funkcjonalne i ich priorytety
 - systemy punktacji gier
@@ -46,7 +56,7 @@ Ponadto wszystkie gry powinny mieć spójną szatę graficzną i prosty interfej
 - komunikacja z serwerem
 - prosty interfejs graficzny, brak menu
 - elementy gry - kolorowe, tło - białe
-- u góry strony umieszczona krótka instrukcja
+- krótka instrukcja u góry gry 
 
 ### 6. Inne wymagania dotyczące produktu
 - działanie w przeglądarce w systemie Android
@@ -55,7 +65,8 @@ Ponadto wszystkie gry powinny mieć spójną szatę graficzną i prosty interfej
 - brak zależności w Internecie
 
 ### 7. Wstępna analiza ryzyka
-| Zagrożenie                                                                | Prawdopodobieństwo | Skutki |
-|---------------------------------------------------------------------------|--------------------|--------|
-| Nieistnienie implementacji bazowej, która byłaby możliwa do wykorzystania | 1                  | 8      |
-| Możliwe poziomy trudności nie są właściwie dobrane do potrzeb systemu     | 2                  | 5      | 
+| Zagrożenie                                                        | Prawdopodobieństwo | Skutki |
+|-------------------------------------------------------------------|--------------------|--------|
+| Błędy przy przekazywaniu wyników gry do serwera                   | 5                  | 9      |
+| Brak implementacji bazowej, która byłaby możliwa do wykorzystania | 1                  | 7      |
+| Poziomy trudności źle dobrane do potrzeb systemu                  | 3                  | 5      | 
