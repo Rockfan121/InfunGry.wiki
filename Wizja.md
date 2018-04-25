@@ -64,12 +64,14 @@ Użytkownikowi zostają wyświetlone trzy słupki, na lewym jest umieszczona okr
 Poziom trudności będzie uzyskiwany poprzez wybranie odpowiedniej liczby krążków. 
  
 ### 5. Wymagania funkcjonalne i ich priorytety
-- systemy punktacji gier
-- określone poziomy trudności
-- komunikacja z serwerem
-- prosty interfejs graficzny, brak menu
-- elementy gry - kolorowe, tło - białe
-- krótka instrukcja u góry gry 
+| Wymaganie                              | Priorytet  |
+|----------------------------------------|------------|
+| systemy punktacji gier                 |     9      |
+- określone poziomy trudności            |     7      |
+- komunikacja z serwerem                 |     9      |
+- prosty interfejs graficzny, brak menu  |     6      |
+- elementy gry - kolorowe, tło - białe   |     5      |
+- krótka instrukcja u góry gry           |     6      |
 
 ### 6. Inne wymagania dotyczące produktu
 - działanie w przeglądarce w systemie Android
