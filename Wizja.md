@@ -1,7 +1,8 @@
-| Data  | Wersja | Opis                              | Autor         |
-| ------|--------|-----------------------------------|---------------|
-| 23.04 | 0.1    | Szablon z uzupełnionym początkiem | Karolina Mura |
-| 24.04 | 0.2    | Problem, użytkownik, wymagania    | Kamil Kurp    |
+| Data  | Wersja | Opis                                                  | Autor         |
+| ------|--------|-------------------------------------------------------|---------------|
+| 23.04 | 0.1    | Szablon z uzupełnionym początkiem                     | Karolina Mura |
+| 24.04 | 0.2    | Problem, użytkownik, wymagania                        | Kamil Kurp    |
+| 25.04 | 0.3    | Zmiana opisu, dodanie nowych wymagań i analizy ryzyka | Karolina Mura |
 
 ### 1. Wstęp
 Celem niniejszego dokumentu jest ogólne nakreślenie i scharakteryzowanie wymagań stawianych systemowi ze względu na jego przeznaczenie i sposób użycia, a także określenie najważniejszych założeń jego realizacji. Wszelkie decyzje implementacyjne nie są tu podejmowane i opisane zostaną w następnych dokumentach. 
@@ -30,19 +31,29 @@ Rozwiązanie: implementacja gier z jasnym systemem punktacji, które pozwalają 
 Użytkownikiem jest gracz, który grając zdobywa punkty. System będzie wchodził w współpracę z sewerem, który będzie serwował gry różnym graczom i oczekiwał przekazania ich wyników.
 
 ### 4. Opis produktu 
-Tworzone produkty mają być częścią systemu infun. W systemie tym będzie można tworzyć zawody, w których będą brali udział gracze. Graczom zostaną przydzielone zadania do rozwiązania, m.in.: tetris, 2048, układanka, wieże Hanoi. 
-Produkty udostępnią je poprzez wykorzystanie istniejących implementacji tych gier. Zapewnią również mechanizmy umożliwiające korzystanie z gier przez system infun.
+Produkt obejmuje cztery gry, które będą mogły zostać wykorzystane przez system: 2048, tetris, układanka, wieże Hanoi.
+Każda z tych gier będzie bazowała na istniejącej implementacji w języku JavaScript, która zostanie dostosowana do komunikacji z serwerem. Gry będzie można rozgrywać na różnych poziomach trudności - będą one zależały od parametrów specyficznych dla każdej z gier:
+* układanka - liczba elementów, 
+* wieże Hanoi  - liczbę krążków.
+Wynikiem dla każdego z zadań będzie liczba z zakresu [0-1], którą oktrzymuje serwer jako informację zwrotną. 
+Ponadto wszystkie gry powinny mieć spójną szatę graficzną i prosty interfejs graficzny.
  
 ### 5. Wymagania funkcjonalne i ich priorytety
 - systemy punktacji gier
 - określone poziomy trudności
 - komunikacja z serwerem
+- prosty interfejs graficzny, brak menu
+- elementy gry - kolorowe, tło - białe
+- u góry strony umieszczona krótka instrukcja
 
 ### 6. Inne wymagania dotyczące produktu
 - działanie w przeglądarce w systemie Android
 - w gry można grać na ekranie dotykowym
 - szybkie działanie gier
+- brak zależności w Internecie
 
 ### 7. Wstępna analiza ryzyka
-
-
+| Zagrożenie                                                                | Prawdopodobienstwo | Skutki |
+|---------------------------------------------------------------------------|--------------------|--------|
+| Niesitnienie implementacji bazowej, która byłaby możliwa do wykorzystania | 1                  | 8      |
+| Możliwe poziomy trudności nie są właściwie dobrane do potrzeb systemu     | 2                  | 5      | 
