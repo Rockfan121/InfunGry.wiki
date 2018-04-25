@@ -3,6 +3,7 @@
 | 23.04 | 0.1    | Szablon z uzupełnionym początkiem                     | Karolina Mura |
 | 24.04 | 0.2    | Problem, użytkownik, wymagania                        | Kamil Kurp    |
 | 25.04 | 0.3    | Zmiana opisu, dodanie nowych wymagań i analizy ryzyka | Karolina Mura |
+| 24.04 | 0.4    | Opisy gier                                            | Kamil Kurp    |
 
 ### 1. Wstęp
 Celem niniejszego dokumentu jest ogólne nakreślenie i scharakteryzowanie wymagań stawianych systemowi ze względu na jego przeznaczenie i sposób użycia, a także określenie najważniejszych założeń jego realizacji. Wszelkie decyzje implementacyjne nie są tu podejmowane i opisane zostaną w następnych dokumentach. 
@@ -37,6 +38,18 @@ Każda z tych gier będzie bazowała na istniejącej implementacji w języku Jav
 
 Wynikiem dla każdego z zadań będzie liczba z zakresu [0-1] (0 - porażka, 1 - wygrana /najlepszy możliwy wynik), którą otrzymuje serwer jako informację zwrotną. 
 Ponadto wszystkie gry powinny mieć spójną szatę graficzną i prosty interfejs graficzny.
+
+**4.1 2048 - opis**
+
+Celem gry jest takie przesuwanie i łączenie pojawiających się na planszy klocków, aby utworzyć klocek z liczbą 2048. Za każde połączone klocki gracz uzyskuje punkty.
+
+Poziom trudności będzie określony poprzez odpowiednio dużą ilość punktów do zdobycia.
+
+**4.2 Tetris - opis**
+
+Gracz będzie miał do rozegrania tradycyjną wersję gry tetris, gdzie klocki różnych kształtów spadają w dół kierowane przez gracza. Ułożenie całego rzędu kafelków powoduje jego zniknięcie i uzyskanie punktów przez gracza.
+
+O poziomie trudności będzie decydowała szybkość spadania klocków.
 
 **4.3 Układanka - opis**
 
