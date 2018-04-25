@@ -10,10 +10,10 @@ Celem niniejszego dokumentu jest ogólne nakreślenie i scharakteryzowanie wymag
 **1.1 Słownik**
 
 | Pojęcie | Definicja                                                                |
-| --------|--------------------------------------------------------------------------|
-|gracz    |osoba rozwiązująca zadania w systemie                                     |
-|system   |infun, system webowy do rozwiązywania zadań w czasie rzeczywistym         |
-|zadanie  |gra, składowa systemu, umożliwia zdobycie punktów przez użytkownika-gracza|
+| --------|------------------------------------------------------------------------------|
+|gracz    |osoba rozwiązująca zadania w systemie                                         |
+|system   |infun, system webowy do rozwiązywania zadań w czasie rzeczywistym             |
+|gra      |zadanie, składowa systemu, umożliwia zdobycie punktów przez użytkownika-gracza|
 
 **1.2 Odnośniki**
 * [Jigsaw Puzzle](https://github.com/tsi/puzzled) - implementacja układanki możliwej do wykorzystania jako zadanie
@@ -31,11 +31,13 @@ Rozwiązanie: implementacja gier z jasnym systemem punktacji, które pozwalają 
 Użytkownikiem jest gracz, który grając zdobywa punkty. System będzie wchodził w współpracę z sewerem, który będzie serwował gry różnym graczom i oczekiwał przekazania ich wyników.
 
 ### 4. Opis produktu 
+
 Produkt obejmuje cztery gry, które będą mogły zostać wykorzystane przez system: 2048, tetris, układanka, wieże Hanoi.
 Każda z tych gier będzie bazowała na istniejącej implementacji w języku JavaScript, która zostanie dostosowana do komunikacji z serwerem. Gry będzie można rozgrywać na różnych poziomach trudności - będą one zależały od parametrów specyficznych dla każdej z gier:
 * układanka - liczba elementów, 
 * wieże Hanoi  - liczbę krążków.
-Wynikiem dla każdego z zadań będzie liczba z zakresu [0-1], którą oktrzymuje serwer jako informację zwrotną. 
+
+Wynikiem dla każdego z zadań będzie liczba z zakresu [0-1], którą otrzymuje serwer jako informację zwrotną. 
 Ponadto wszystkie gry powinny mieć spójną szatę graficzną i prosty interfejs graficzny.
  
 ### 5. Wymagania funkcjonalne i ich priorytety
@@ -53,7 +55,7 @@ Ponadto wszystkie gry powinny mieć spójną szatę graficzną i prosty interfej
 - brak zależności w Internecie
 
 ### 7. Wstępna analiza ryzyka
-| Zagrożenie                                                                | Prawdopodobienstwo | Skutki |
+| Zagrożenie                                                                | Prawdopodobieństwo | Skutki |
 |---------------------------------------------------------------------------|--------------------|--------|
-| Niesitnienie implementacji bazowej, która byłaby możliwa do wykorzystania | 1                  | 8      |
+| Nieistnienie implementacji bazowej, która byłaby możliwa do wykorzystania | 1                  | 8      |
 | Możliwe poziomy trudności nie są właściwie dobrane do potrzeb systemu     | 2                  | 5      | 
